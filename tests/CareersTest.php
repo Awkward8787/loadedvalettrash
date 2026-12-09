@@ -39,7 +39,9 @@ final class CareersTest extends TestCase
         $this->assertStringContainsString('Starting at $18 an hour.', $page->body);
         $this->assertStringContainsString('Supervisor', $page->body);
         $this->assertStringContainsString('Starting at $20 an hour.', $page->body);
-        $this->assertStringContainsString('Monday through Friday', $page->body);
+        $this->assertStringContainsString('Monday, Wednesday, and Friday', $page->body);
+        $this->assertStringContainsString('value="tue"', $page->body);
+        $this->assertStringContainsString('value="thu"', $page->body);
         $this->assertStringContainsString('6:00 to 8:00 PM', $page->body);
         $this->assertStringContainsString('8:00 to 10:00 PM', $page->body);
         $this->assertStringContainsString('compactor or dumpster', $page->body);

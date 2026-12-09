@@ -7,12 +7,12 @@ $pickup = clock_range((string) $settings['pickup_start'], (string) $settings['pi
   <div class="wrap">
     <p class="eyebrow">Services</p>
     <h1>Doorstep valet, event cleanup, and junk pickup.</h1>
-    <p class="lede">Three jobs. Doorstep valet is the weeknight route for apartment complexes. Party and event cleanup is quoted per event. Junk pickup, including furniture and move-out items, has no price on this page.</p>
+    <p class="lede">Three jobs. Doorstep valet runs Monday, Wednesday, and Friday for apartment complexes. Party and event cleanup is quoted per event. Junk pickup, including furniture and move-out items, has no price on this page.</p>
     <div class="grid-3 services">
       <article class="card">
         <h2>Doorstep valet trash</h2>
         <p class="price"><?= e($price) ?> <small>/ door / month</small></p>
-        <p>For apartment complexes. Residents who want it opt in through the leasing office. The office bills <?= e($price) ?> a month as a rent add-on, the same way it bills pet rent. Porters pick up outside each door Monday through Friday evenings and carry the trash to the property compactor. They do not enter the apartment.</p>
+        <p>For apartment complexes. Residents who want it opt in through the leasing office. The office bills <?= e($price) ?> a month as a rent add-on, the same way it bills pet rent. Porters pick up outside each door Monday, Wednesday, and Friday evenings and carry the trash to the property compactor. They do not enter the apartment.</p>
         <p>Set-out is <?= e($setout) ?>. Pickup is <?= e($pickup) ?>. You can also buy it community-wide and set your own resident fee. That price is a quote, not a number on this page.</p>
         <a class="btn btn-primary" href="/contact">Request a proposal</a>
       </article>

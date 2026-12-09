@@ -40,7 +40,7 @@ final class PublicController extends Controller
 
     public function how(): Response
     {
-        return $this->page('public/how', 'How valet trash works', 'Monday through Friday doorstep pickup for apartment communities in ' . $this->areaName() . '. Set-out window, bag rules, and what the leasing office does.', [
+        return $this->page('public/how', 'How valet trash works', 'Monday, Wednesday, and Friday doorstep pickup for apartment communities in ' . $this->areaName() . '. Set-out window, bag rules, and what the leasing office does.', [
             'holidays' => $this->upcomingHolidays(),
         ]);
     }
@@ -712,7 +712,7 @@ final class PublicController extends Controller
             ],
             [
                 'q' => 'What do residents do?',
-                'a' => 'Monday through Friday, tie the trash in a bag and put it inside your can. Put your trash can outside your door with the bagged trash inside it during ' . $setout . '. Never put a loose bag on the ground. A second bag goes on top of the can, never on the ground or beside it. On extra-bag nights, extra bags go only on top of the can, never on the ground or beside it. Not on stairs or walkways. Porters collect from ' . $pickup . ' and take the trash to the property compactor or dumpster. Cans left out before the window, or still out after pickup, go back inside. Loose bags scatter garbage.',
+                'a' => 'On Monday, Wednesday, and Friday, tie the trash in a bag and put it inside your can. Put your trash can outside your door with the bagged trash inside it during ' . $setout . '. Never put a loose bag on the ground. A second bag goes on top of the can, never on the ground or beside it. On extra-bag nights, extra bags go only on top of the can, never on the ground or beside it. Not on stairs or walkways. Porters collect from ' . $pickup . ' and take the trash to the property compactor or dumpster. Cans left out before the window, or still out after pickup, go back inside. Loose bags scatter garbage.',
             ],
             [
                 'q' => 'What are the bag rules?',
@@ -740,7 +740,7 @@ final class PublicController extends Controller
             ],
             [
                 'q' => 'Which nights do you run?',
-                'a' => 'Monday through Friday, including Friday night, so the can can go out before the weekend. We do not run Saturday or Sunday. Listed holidays are off, with notice ahead of time, and the next service night allows up to ' . $holidayBags . ' bags. Severe storms, lightning, or a tropical-storm warning can delay a route up to two hours or cancel it. Residents are told by 7 PM, and the next night is a double-bag night. On those extra-bag nights, extra bags go only on top of the can, never on the ground or beside it.',
+                'a' => 'Monday, Wednesday, and Friday, including Friday night, so the can can go out before the weekend. We do not run Saturday or Sunday. Listed holidays are off, with notice ahead of time, and the next service night allows up to ' . $holidayBags . ' bags. Severe storms, lightning, or a tropical-storm warning can delay a route up to two hours or cancel it. Residents are told by 7 PM, and the next night is a double-bag night. On those extra-bag nights, extra bags go only on top of the can, never on the ground or beside it.',
             ],
         ];
         $items[] = [
@@ -769,7 +769,7 @@ final class PublicController extends Controller
         $s = Settings::get();
         return [
             'title' => 'Careers',
-            'description' => 'Laborer starts at $18 an hour. Supervisor starts at $20 an hour. Monday through Friday evening routes in Valdosta / Lowndes County.',
+            'description' => 'Laborer starts at $18 an hour. Supervisor starts at $20 an hour. Monday, Wednesday, and Friday evening routes in Valdosta / Lowndes County.',
             'setout' => clock_range((string) $s['setout_start'], (string) $s['setout_end']),
             'pickup' => clock_range((string) $s['pickup_start'], (string) $s['pickup_end']),
         ];
@@ -892,7 +892,7 @@ final class PublicController extends Controller
     private function defaultDescription(): string
     {
         $price = $this->priceWhole();
-        return 'Serving apartment communities in ' . $this->areaName() . '. Residents opt in for ' . $price . ' a month. Monday to Friday evening pickup. Request a proposal.';
+        return 'Serving apartment communities in ' . $this->areaName() . '. Residents opt in for ' . $price . ' a month. Monday, Wednesday, and Friday evening pickup. Request a proposal.';
     }
 
     private function areaName(): string

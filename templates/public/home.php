@@ -10,7 +10,7 @@ $pickup = clock_range((string) $settings['pickup_start'], (string) $settings['pi
       <?php if (filled($settings['service_area'] ?? null)): ?>
         <p class="eyebrow"><?= e((string) $settings['service_area']) ?></p>
       <?php endif; ?>
-      <h1>Doorstep valet trash for your residents, Monday through Friday.</h1>
+      <h1>Doorstep valet trash for your residents, Monday, Wednesday, and Friday.</h1>
       <p class="lede"><?php if (filled($settings['service_area'] ?? null)): ?>Serving apartment communities in <?= e((string) $settings['service_area']) ?>. <?php endif; ?>Residents who want it opt in for <?= e($price) ?> a month. Your office bills it like pet rent. Our porters take bagged trash from the can outside each door to your compactor. No extra staff.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="/contact?intent=walkthrough">Book a walkthrough</a>
@@ -27,7 +27,7 @@ $pickup = clock_range((string) $settings['pickup_start'], (string) $settings['pi
         poster="/assets/media/lvt-commercial-poster.jpg"
         width="1280"
         height="720"
-        aria-label="Loaded Valet Trash commercial. Porters collect bagged trash from the can outside each door, Monday through Friday."
+        aria-label="Loaded Valet Trash commercial. Porters collect bagged trash from the can outside each door, Monday, Wednesday, and Friday."
       >
         <source src="/assets/media/lvt-commercial-720p.mp4" type="video/mp4">
         <track kind="captions" src="/assets/media/lvt-commercial.en.vtt" srclang="en" label="English" default>
@@ -52,7 +52,7 @@ $pickup = clock_range((string) $settings['pickup_start'], (string) $settings['pi
       <article class="card">
         <h3>Doorstep valet trash</h3>
         <p class="price"><?= e($price) ?> <small>/ door / month</small></p>
-        <p>For apartment complexes. Residents opt in through the leasing office. Your office bills <?= e($price) ?> a month as a rent add-on, the same way it bills pet rent. Porters pick up outside each door Monday through Friday evenings.</p>
+        <p>For apartment complexes. Residents opt in through the leasing office. Your office bills <?= e($price) ?> a month as a rent add-on, the same way it bills pet rent. Porters pick up outside each door Monday, Wednesday, and Friday evenings.</p>
         <a class="btn btn-primary" href="/contact">Request a proposal</a>
       </article>
       <article class="card">
@@ -80,7 +80,7 @@ $pickup = clock_range((string) $settings['pickup_start'], (string) $settings['pi
     <div class="grid-4">
       <article class="card"><div class="step-no">1</div><h3>Resident opts in</h3><p>They sign a one-page addendum at the office or in the resident portal.</p></article>
       <article class="card"><div class="step-no">2</div><h3>Office bills <?= e($price) ?></h3><p>It sits on the ledger like pet rent. Only residents who want it are charged.</p></article>
-      <article class="card"><div class="step-no">3</div><h3>We collect weeknights</h3><p>The can goes out <?= e($setout) ?>, with the bagged trash inside it. Never put a loose bag on the ground. Porters haul it <?= e($pickup) ?>. They never enter the apartment.</p></article>
+      <article class="card"><div class="step-no">3</div><h3>We collect Monday, Wednesday, and Friday</h3><p>The can goes out <?= e($setout) ?>, with the bagged trash inside it. Never put a loose bag on the ground. Porters haul it <?= e($pickup) ?>. They never enter the apartment.</p></article>
       <article class="card"><div class="step-no">4</div><h3>One remittance</h3><p>On the 1st we send the roster. By the 10th you remit, minus the share we agreed.</p></article>
     </div>
     <?php include LVT_ROOT . '/templates/partials/setout-callout.php'; ?>
@@ -133,15 +133,15 @@ $pickup = clock_range((string) $settings['pickup_start'], (string) $settings['pi
   <div class="wrap">
     <div class="section-head">
       <h2>Who we serve</h2>
-      <p>Weeknight doorstep routes for communities, plus cleanup after events and junk pickup.</p>
+      <p>Monday, Wednesday, and Friday doorstep routes for communities, plus cleanup after events and junk pickup.</p>
     </div>
     <div class="grid-3">
       <article class="card"><h3>Apartments</h3><p>Garden and mid-rise communities that want cleaner breezeways without staffing a trash run. Residents opt in through the leasing office.</p></article>
       <article class="card"><h3>Property management</h3><p>One operator across communities in <?= e((string) ($settings['service_area'] ?? service_area_phrase())) ?>, with a roster your offices can bill from.</p></article>
       <article class="card"><h3>HOAs and townhomes</h3><p>Shared dumpsters, private drives, and a board that wants a written set of can rules.</p></article>
-      <article class="card"><h3>Student housing</h3><p>Weeknight pickup, including Friday, when the dumpster trip is the last thing anyone wants to do.</p></article>
+      <article class="card"><h3>Student housing</h3><p>Monday, Wednesday, and Friday pickup, including Friday, when the dumpster trip is the last thing anyone wants to do.</p></article>
       <article class="card"><h3>Senior living</h3><p>Doorstep service for residents who should not be hauling a can across a property at night.</p></article>
-      <article class="card"><h3>Short-term rentals</h3><p>Hosts with a cluster of doors who need a recurring weeknight pickup. Ask for a quote.</p></article>
+      <article class="card"><h3>Short-term rentals</h3><p>Hosts with a cluster of doors who need a recurring Monday, Wednesday, and Friday pickup. Ask for a quote.</p></article>
       <article class="card">
         <h3>Party and event cleanup</h3>
         <p>Cleanup after parties and events, for residents, for properties and clubhouses, and for private events.</p>
