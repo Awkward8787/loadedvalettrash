@@ -7,12 +7,12 @@ $pickup = clock_range((string) $settings['pickup_start'], (string) $settings['pi
   <div class="wrap">
     <p class="eyebrow">Service</p>
     <h1>How valet trash works</h1>
-    <p class="lede">Monday through Friday. Residents set a trash can outside the door for two hours, with the bagged trash inside it. Never put a loose bag on the ground. Porters take it to the community compactor the same night.</p>
+    <p class="lede">Monday, Wednesday, and Friday. Residents set a trash can outside the door for two hours, with the bagged trash inside it. Never put a loose bag on the ground. Porters take it to the community compactor the same night.</p>
     <div class="grid-2">
       <article class="card">
         <h2>Schedule</h2>
         <ul class="rule-list">
-          <li>Service days: Monday, Tuesday, Wednesday, Thursday, and Friday. No Saturday or Sunday service.</li>
+          <li>Service days: Monday, Wednesday, and Friday. No Saturday or Sunday service.</li>
           <li>Set-out window: <?= e($setout) ?>.</li>
           <li>Porter pickup: <?= e($pickup) ?>.</li>
           <li>Trash left out before the window, or still out after pickup, goes back inside.</li>

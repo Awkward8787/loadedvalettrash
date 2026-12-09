@@ -5,7 +5,7 @@
     <h1>Terms of service</h1>
     <p>These terms describe the Loaded Valet Trash website and the default service offer. A signed service agreement with a property controls if it says something different. This page is not legal advice. Have your own counsel read any agreement before you sign it.</p>
     <h2>The service</h2>
-    <p>On the doorstep route we collect bagged household trash from the can outside the door on Monday through Friday evenings and take it to the property’s compactor or dumpster. Put your trash can outside your door with the bagged trash inside it. Never put a loose bag on the ground. We do not haul that doorstep trash off the property, and we do not enter homes. The set-out window, pickup window, bag limits, and holiday list on the <a href="/how-it-works">how it works</a> page are the default rules.</p>
+    <p>On the doorstep route we collect bagged household trash from the can outside the door on Monday, Wednesday, and Friday evenings and take it to the property’s compactor or dumpster. Put your trash can outside your door with the bagged trash inside it. Never put a loose bag on the ground. We do not haul that doorstep trash off the property, and we do not enter homes. The set-out window, pickup window, bag limits, and holiday list on the <a href="/how-it-works">how it works</a> page are the default rules.</p>
     <h2>Opt-in price</h2>
     <p>The default resident price is <?= e($price) ?> per opted-in door each month, billed by the leasing office as a rent add-on. The property remits collections, minus any property share written into the agreement, by the 10th. Billing is not prorated for the holiday nights or weather cancellations built into the schedule.</p>
     <h2>Community-wide service</h2>
@@ -13,7 +13,7 @@
     <h2>Event cleanup and junk pickup</h2>
     <p>Party and event cleanup is quoted per event. Junk pickup, including furniture and move-out items, is a separate request. This page does not set a junk pickup price. Those jobs are separate from the weekly doorstep route.</p>
     <h2>Trial</h2>
-    <p>A free 30-day trial, when we offer one, covers Monday to Friday service on the buildings the manager names. The property gives porters access to the gate and compactor and joins a short check-in around day 14 and day 30. Either side can stop at the end of the trial. After a trial, service continues month to month unless a signed agreement sets a longer term.</p>
+    <p>A free 30-day trial, when we offer one, covers Monday, Wednesday, and Friday service on the buildings the manager names. The property gives porters access to the gate and compactor and joins a short check-in around day 14 and day 30. Either side can stop at the end of the trial. After a trial, service continues month to month unless a signed agreement sets a longer term.</p>
     <h2>Missed pickups and violations</h2>
     <p>Report a can that was out on time by <?= e((string) $settings['missed_report_by']) ?> the next day. If it was our miss, we return the same day. Rule breaks get a door notice. The third notice in 30 days is for the office. Any lease fine or pause is the property’s decision.</p>
     <h2>Certificate</h2>

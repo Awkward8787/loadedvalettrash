@@ -187,7 +187,7 @@ final class JunkPickupTest extends TestCase
             'qty_bags' => '0',
             'address' => '100 Peachtree St, Atlanta',
             'service_area' => 'atlanta',
-            'preferred_on' => '2026-12-01',
+            'preferred_on' => today_date(),
             'name' => 'Jamie Resident',
             'email' => 'jamie@example.test',
             'phone' => '',
