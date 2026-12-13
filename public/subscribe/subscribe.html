@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Subscribe: $20/month Doorstep Valet Trash | Loaded Valet Trash</title>
+  <meta name="description" content="Individual doorstep valet trash for apartment residents. $20/month, billed monthly by Square. Cancel anytime.">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="preload" href="assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="subscribe.css">
+  <script src="subscribe.js" defer></script>
+</head>
+<body data-api="https://api.loadedvalet.com/v1">
+  <a class="skip" href="#signup">Skip to sign-up form</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="https://loadedvalet.com/" aria-label="Loaded Valet Trash home">
+        <img src="assets/loaded-valet-trash-logo.png" alt="Loaded Valet Trash" width="62" height="72">
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="https://loadedvalet.com/">Home</a>
+        <a class="btn btn-ghost btn-small" href="tel:+12295958852">Call (229) 595-8852</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">Individual resident plan</span>
+          <h1>Doorstep valet trash. $20 a month.</h1>
+          <p class="lede">Your leasing office isn't on our service yet? Sign up on your own. Set your can out by your door at night and our crew carries it to the compactor.</p>
+          <a class="btn btn-primary" href="#signup">Start my plan</a>
+        </div>
+        <aside class="card plan" aria-labelledby="plan-title">
+          <h2 id="plan-title">Individual Doorstep Pickup</h2>
+          <p class="price"><span class="amount">$20</span><span class="per">/ month</span></p>
+          <div class="fact">Pickup nights <span>Mon, Wed &amp; Fri (or your complex's schedule)</span></div>
+          <div class="fact">Set-out window <span>6:00 &ndash; 8:00 PM</span></div>
+          <div class="fact">Pickup window <span>8:00 &ndash; 10:00 PM</span></div>
+          <div class="fact">Billing <span>Monthly through Square</span></div>
+          <div class="fact">Cancel <span>Anytime in the Loaded Valet app</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="wrap rules-wrap" aria-labelledby="rules-title">
+      <div class="card rules">
+        <span class="eyebrow">Set-out rules</span>
+        <h2 id="rules-title">How to set out your trash</h2>
+        <ul class="rule-list">
+          <li><strong>Put your trash can outside your door with the bagged trash inside it. Never put a loose bag on the ground.</strong></li>
+          <li>Tie the trash in a bag and put it inside your can. Set the can right outside your door during the set-out window (6&ndash;8 PM). Not on stairs or walkways.</li>
+          <li>A second bag goes <strong>on top of the can</strong>, never on the ground.</li>
+          <li>Extra-bag nights: extra bags go <strong>only on top of the can</strong>, never beside it or on the ground.</li>
+        </ul>
+        <p class="small">Not accepted: furniture or bulk items, mattresses, electronics, paint, chemicals or batteries, needles or medical waste, construction debris, hot ashes, unbagged pet waste or litter. Cardboard: flattened and tied, up to 2 boxes.</p>
+      </div>
+    </section>
+
+    <section class="wrap form-wrap" id="signup" aria-labelledby="form-title">
+      <div class="card">
+        <span class="eyebrow">Step 1 of 2</span>
+        <h2 id="form-title">Your door</h2>
+        <p class="muted">Next you'll pay on Square's secure checkout page. Use the same email and password to sign in to the Loaded Valet app.</p>
+
+        <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+
+        <form id="subscribe-form" class="form" novalidate>
+          <div class="grid2">
+            <label>Full name<input name="full_name" autocomplete="name" required maxlength="120"></label>
+            <label>Phone<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="32" placeholder="(229) 555-0123"></label>
+          </div>
+          <div class="grid2">
+            <label>Email<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+            <label>Create a password<input name="password" type="password" autocomplete="new-password" required minlength="8" maxlength="128" aria-describedby="pw-help"><span id="pw-help" class="help">8+ characters with a letter and a number</span></label>
+          </div>
+          <label>Apartment complex
+            <select name="property_id" id="property-select" required>
+              <option value="">Choose your complex</option>
+              <option value="other">My complex isn't listed</option>
+            </select>
+          </label>
+          <label id="complex-name-row" hidden>Complex name and street address
+            <input name="complex_name" maxlength="160" placeholder="e.g. Magnolia Court, 1200 Dawson Rd">
+          </label>
+          <div class="grid2">
+            <label>Building<input name="building_label" maxlength="80" placeholder="e.g. B"></label>
+            <label>Unit number<input name="unit_number" required maxlength="32" placeholder="e.g. 204"></label>
+          </div>
+          <label>Gate or access notes (optional)
+            <textarea name="gate_instructions" maxlength="500" rows="3" placeholder="e.g. Call box 204, building faces the pool"></textarea>
+          </label>
+          <label class="check"><input type="checkbox" name="agree_set_out_rules" required>
+            <span>I'll put my can outside my door with the bag inside it, a second bag on top of the can, and never a loose bag on the ground.</span>
+          </label>
+          <button class="btn btn-primary btn-block" type="submit" id="submit-btn">Continue to secure Square checkout ($20/month)</button>
+          <p class="small center">Billed monthly by Square. You can pause or cancel anytime in the Loaded Valet app.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="wrap" id="done" hidden>
+      <div class="card done">
+        <span class="eyebrow">You're on the list</span>
+        <h2>Payment received. Welcome to Loaded Valet.</h2>
+        <p>Your door is added to the next pickup night once Square confirms your payment. Download the <strong>Loaded Valet</strong> app and sign in with your email to see your pickup nights, report a missed pickup or manage your plan.</p>
+        <p class="small">Questions? Call <a href="tel:+12295958852">(229) 595-8852</a> or email <a href="mailto:info@loadedvalet.com">info@loadedvalet.com</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <p><strong>Loaded Valet Trash</strong><br>Doorstep valet trash for apartment communities.</p>
+      <p><a href="tel:+12295958852">(229) 595-8852</a><br><a href="mailto:info@loadedvalet.com">info@loadedvalet.com</a></p>
+      <p><a href="/privacy">Privacy Policy</a><br><a href="/terms">Terms</a></p>
+    </div>
+  </footer>
+</body>
+</html>
